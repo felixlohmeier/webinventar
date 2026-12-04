@@ -8,3 +8,5 @@ __pycache__/
 *_ips.csv
 webinventar.json
 inventar*.json
+data
+.DS_STORE
